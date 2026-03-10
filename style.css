@@ -1,0 +1,75 @@
+body {
+font-family: Arial, sans-serif;
+margin: 40px;
+background-color: #f4f4f4;
+}
+
+h1 {
+margin-bottom: 10px;
+}
+
+form {
+background: white;
+padding: 20px;
+border-radius: 6px;
+max-width: 450px;
+}
+
+fieldset {
+border: 1px solid #ccc;
+padding: 15px;
+}
+
+label {
+display: block;
+margin-top: 15px;
+}
+
+input {
+width: 100%;
+padding: 8px;
+margin-top: 5px;
+border: 1px solid #ccc;
+border-radius: 4px;
+}
+
+input:invalid {
+border-color: red;
+}
+
+input:valid {
+border-color: green;
+}
+
+.error {
+color: red;
+font-size: 14px;
+}
+
+#errorSummary {
+color: red;
+margin-bottom: 10px;
+font-weight: bold;
+}
+
+button {
+margin-top: 20px;
+padding: 10px 15px;
+background: #0077cc;
+color: white;
+border: none;
+border-radius: 4px;
+cursor: pointer;
+}
+
+button:hover {
+background: #005fa3;
+}
+
+#savedData {
+margin-top: 40px;
+}
+
+ul {
+padding-left: 20px;
+}
